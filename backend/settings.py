@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-y#lv@ls255+cyx$f6d%@2yxp^y_egg)6_*mt!#@y4fphy+)rl2
 DEBUG = True
 
 # ALLOWED_HOSTS = []
-ALLOWED_HOSTS = os.environ.get( "DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1" ).split(",") 
+ALLOWED_HOSTS = os.environ.get( "DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1,backend-django-project-2.onrender.com/" ).split(",") 
 
 
 # Application definition
@@ -135,7 +135,7 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 
 
-CORS_ALLOWED_ORIGINS = [ "https://frontend-tau-seven-nmkok9shyj.vercel.app", "http://localhost:5173",] # your deployed frontend 
+CORS_ALLOWED_ORIGINS = [ "frontendproject-1fd5tsir1-dhanusree-rajasekaran.vercel.app", "http://localhost:5173",] # your deployed frontend 
 
 
 CORS_ALLOW_ALL_ORIGINS = False 
